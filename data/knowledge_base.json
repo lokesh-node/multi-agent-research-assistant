@@ -1,0 +1,52 @@
+{
+  "documents": [
+    {
+      "id": "doc-mcp-01",
+      "title": "Model Context Protocol (MCP) Architecture",
+      "category": "Protocol & Standards",
+      "summary": "MCP is an open standard created to connect AI models safely and seamlessly to local and remote data sources and tools.",
+      "content": "Model Context Protocol (MCP) is an open-source standard designed by Anthropic and adopted across the AI industry. It defines a client-server architecture where host applications (like Claude Desktop, Antigravity, or custom agents) act as MCP clients, and tool/data providers act as MCP servers. Standard transport layers include stdio for local processes and SSE (Server-Sent Events) or HTTP for remote servers. Key capabilities include Tools (executable functions), Resources (readable data URIs), and Prompts (reusable prompt templates). MCP eliminates the need to build N-to-M custom integrations between models and data sources.",
+      "tags": ["MCP", "Model Context Protocol", "Tools", "Client-Server", "Standards"]
+    },
+    {
+      "id": "doc-langgraph-01",
+      "title": "LangGraph State-Graph Multi-Agent Orchestration",
+      "category": "Multi-Agent Frameworks",
+      "summary": "LangGraph is a framework for building stateful, multi-actor applications with LLMs using cyclical graph structures.",
+      "content": "LangGraph extends LangChain by representing agent workflows as directed cyclical graphs. Unlike simple linear DAG chains, LangGraph supports loops, persistence, human-in-the-loop validation, and fine-grained state checkpoints. In multi-agent architectures, agents interact via a shared state object. The Supervisor pattern routes incoming tasks to specialized worker subgraphs (or worker agents wrapped as tools) based on prompt routing logic and execution status.",
+      "tags": ["LangGraph", "Multi-Agent", "Supervisor", "StateGraph", "Cyclic Workflows"]
+    },
+    {
+      "id": "doc-react-01",
+      "title": "ReAct (Reasoning and Acting) Agent Pattern",
+      "category": "Agent Design Patterns",
+      "summary": "ReAct combines reasoning trace generation with task-specific action execution in an iterative loop.",
+      "content": "The ReAct paradigm enables LLMs to solve complex tasks by interleaving Thought, Action, and Observation steps. The agent thinks about the current state, chooses an action (calling a tool), observes the tool's execution result, and repeats until it reaches a Final Answer. LangGraph's create_react_agent helper constructs a prebuilt ReAct agent loop around an LLM and a set of tools.",
+      "tags": ["ReAct", "Reasoning", "Action", "Thought", "Agent Loop"]
+    },
+    {
+      "id": "doc-rag-01",
+      "title": "Retrieval-Augmented Generation (RAG) Architecture",
+      "category": "Data & Search",
+      "summary": "RAG enhances LLM outputs by retrieving relevant external context before generating responses.",
+      "content": "Retrieval-Augmented Generation (RAG) grounds LLM responses on specific documents. Standard RAG pipelines ingest text, split documents into semantic chunks, embed chunks using vector embeddings (e.g. nomic-embed-text), store them in vector databases (e.g. ChromaDB, Pinecone, Qdrant), and perform similarity search (cosine or L2 distance). Hybrid search combines dense vector search with sparse keyword search (BM25) for optimal precision.",
+      "tags": ["RAG", "Retrieval", "Embeddings", "Vector DB", "ChromaDB"]
+    },
+    {
+      "id": "doc-arch-01",
+      "title": "Microservices vs Monolithic Architecture",
+      "category": "System Architecture",
+      "summary": "Comparing monolithic and microservices software design patterns.",
+      "content": "Monolithic architectures package all system components into a single deployable unit. They are simple to test, deploy, and develop initially, but scale poorly across large engineering teams. Microservices decompose systems into independent, loosely coupled services communicating via HTTP/gRPC or message queues. Microservices offer granular scaling, tech-stack flexibility, and fault isolation at the cost of operational complexity, distributed tracing challenges, and network latency.",
+      "tags": ["Architecture", "Microservices", "Monolith", "System Design", "Scalability"]
+    },
+    {
+      "id": "doc-quantum-01",
+      "title": "Quantum Computing vs Classical Computing Basics",
+      "category": "Advanced Computing",
+      "summary": "Core operational principles distinguishing quantum systems from classical digital computers.",
+      "content": "Classical computers store and process information in binary bits (0 or 1). Quantum computers use qubits capable of superposition (existing in linear combinations of |0> and |1> states simultaneously) and entanglement (quantum correlation between qubits). While classical systems excel at sequential deterministic computation, quantum algorithms (e.g. Shor's algorithm, Grover's algorithm) offer exponential speedups for specific mathematical problems like prime factorization and molecular simulation.",
+      "tags": ["Quantum Computing", "Qubits", "Superposition", "Entanglement", "Classical Computing"]
+    }
+  ]
+}
